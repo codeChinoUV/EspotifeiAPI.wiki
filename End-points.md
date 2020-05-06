@@ -1,5 +1,7 @@
 **Espotifei API** cuenta con un sistema de versiones, en cada versión existen categorias que contienen los endpoint de dicha categoria:
 * Versión 1: 
+  * Login
+    * [/v1/login]()
   * Usuarios
     * /v1/usuario
   * Creadores de contenido
