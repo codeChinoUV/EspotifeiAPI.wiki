@@ -1,7 +1,6 @@
 | ¿Quien? | ¿Que hace? | ¿Como? | Entradas | Salidas | Metas |
 | -- | -- | -- | -- | -- | -- |
-| Consumidor de contenido | Reproduce canciones | Buscando por nombre de canción | Buscando por nombre de canción |
-Una lista de canciones | Buscar canciones por nombre |
+| Consumidor de contenido | Reproduce canciones | Buscando por nombre de canción | Buscando por nombre de canción | Una lista de canciones | Buscar canciones por nombre |
 | | | Consultando los generos disponibles | Ninguna | Una lista de generos | Consultar el catologo de generos disponibles|
 | | | Consultando los creadores de contenido por genero | El genero a consultar | El genero a consultar | Consultar el catologo de creadores de contenido por genero |
 | | | Buscando por nombre de artista | El nombre del artista | El nombre del artista | Buscar creadores de contenido por nombre |
@@ -26,13 +25,12 @@ Una lista de canciones | Buscar canciones por nombre |
 | | | Eliminando una lista de reproducción | La lista de reproducción a eliminar | La información de la lista de reproducción eliminada | Eliminar una lista de reproducción |
 | | | Editando una lista de reproducción | La lista de reproducción a editar y la información que sera editada | La información actualizada de la lista de reproducción | Editar una lista de reproducción |
 | | Obtiene estaciones de radio a partir de una canción | Recuperando canciones del mismo genero | Una canción con la cual se generara la radio | Una lista de canciones | Generar una estación de radio personalizada |
-| | Consulta su historial de reproducción | Consultando las canciones que ha reproducido | El rango de fechas del historial de reproducción | Una lista de canciones | Consultar el historial de reproducción |
+| | Consulta su historial de reproducción | Consultando las canciones que ha reproducido | El rango de fechas del historial de reproducción | Una lista de canciones | Consultar el historial de reproducción | 
 | Creador de contenido | Maneja su catalogo de albumes | Creando un album | La información del album | La información del album creado | Crear un album |
 | | | Consultando el catalogo de albumes | Ninguna | Una lista de albumes | Consultar el catalogo de albumes de el creador de contenido | 
 | | | Agreando una cancion a un album | La información de la canción y el album al cual se agregara | La información del album actualizada | Agregar una canción a un album |
 | | | Subiendo una canción | La canción la cual se cargara | Ninguna | Subir una canción | 
-| | | Cargando la portada de un album | La portada | 
-Ninguna | Cargar una portada de un album |
+| | | Cargando la portada de un album | La portada | Ninguna | Cargar una portada de un album |
 | | | Consultando el catalogo de canciones de un album | El album a consultar | Una lista de canciones | Consultar el catalogo de canciones de un album |
 | | | Consultando una cancion de un album | La cancion del album a consultar | La información de la cancion | Consultar la información de una canción de un album |
 | | | Agregando un genero a una cancion | El genero a agregar | El genero agregado | Agregar un genero a una canción |
