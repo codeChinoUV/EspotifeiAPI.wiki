@@ -1,4 +1,5 @@
 | ¿Quien? | ¿Que hace? | ¿Como? | Entradas | Salidas | Metas |
+| -- | -- | -- | -- | -- | -- |
 | Consumidor de contenido | Reproduce canciones | Buscando por nombre de canción | Buscando por nombre de canción |
 Una lista de canciones | Buscar canciones por nombre |
 | | | Consultando los generos disponibles | Ninguna | Una lista de generos | Consultar el catologo de generos disponibles|
