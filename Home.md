@@ -9,7 +9,34 @@
 
 **EspotifeiAPI** es desarrollada como proyecto final de la experiencia educativa _Desarrollo de Sistemas en Red_
 
-La documentación del proyecto se divide en:
-* [Análisis de requerimientos](https://github.com/codeChinoUV/EspotifeiAPI/wiki/Analisis-de-requerimientos)
-* [Diseño](https://github.com/codeChinoUV/EspotifeiAPI/wiki/Dise%C3%B1o)
-* [End Points](https://github.com/codeChinoUV/EspotifeiAPI/wiki/End-points)
+Tabla de contenidos:
+* Introducción
+* Descripción general
+* Características del sistema
+* Requerimientos de datos
+
+### Introducción
+---
+* Introducción
+* Contexto
+
+
+### Descripción general
+---
+* Introducción
+* Clases de usuario
+* Stack de tecnologías
+* Restricciones de implementación
+
+### Características del sistema
+---
+* Modelo del dominio
+* Modelo de clases
+* Diagrama de casos de uso
+* API goals canvas
+* End Points
+
+### Requerimientos de datos
+---
+* Modelo relacional
+
