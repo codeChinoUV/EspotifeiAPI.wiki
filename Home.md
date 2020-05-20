@@ -10,8 +10,6 @@
 **EspotifeiAPI** es desarrollada como proyecto final de la experiencia educativa _Desarrollo de Sistemas en Red_
 
 Tabla de contenidos:
-
-[[_TOC_]]
 ## **Introducción**
 - Introducción
 - Contexto
@@ -28,4 +26,3 @@ Tabla de contenidos:
 - End Points
 ## **Requerimientos de datos**
 - Modelo relacional
-
